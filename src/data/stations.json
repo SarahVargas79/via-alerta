@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "nome": "Mercado",
+        "cidade": "Porto Alegre",
+        "horario": "05:00 - 23:20"
+    },
+    {
+        "id": 2,
+        "nome": "Mathias Velho",
+        "cidade": "Canoas",
+        "horario": "05:20 - 22:40"
+    }
+]

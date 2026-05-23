@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a2e6b;
+  --color-primary: #1c5feb;
+  --color-alert-warning: #eab308;
+  --color-alert-danger: #ef4444;
+}
+
+body {
+  background-color: var(--color-background);
+  color: #f3f4f6;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(28, 95, 235, 0.4);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(28, 95, 235, 0.7);
+}
+
+/* Suporte para Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(28, 95, 235, 0.4) transparent;
+}

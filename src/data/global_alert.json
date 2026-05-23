@@ -1,0 +1,13 @@
+{
+    "ativo": true,
+    "titulo": "Interrupção Grave",
+    "mensagem": "Linha interrompida entre Mercado e São Pedro.",
+    "alternativas": [
+        {
+            "id": 1,
+            "tipo": "bus",
+            "linha": "E10 - Integração Farrapos",
+            "detalhe": "A cada 10 min"
+        }
+    ]
+}
